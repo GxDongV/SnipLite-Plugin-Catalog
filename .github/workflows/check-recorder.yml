@@ -1,0 +1,28 @@
+name: Verify Screen Recorder release
+on:
+  pull_request:
+    paths:
+      - catalog.json
+      - scripts/check-recorder.py
+      - .github/workflows/check-recorder.yml
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check the proposed catalog against the latest stable release
+        if: github.event_name == 'pull_request'
+        run: python3 scripts/check-recorder.py
+      - name: Check the published catalog and GitHub Pages
+        if: github.event_name != 'pull_request'
+        run: python3 scripts/check-recorder.py --pages

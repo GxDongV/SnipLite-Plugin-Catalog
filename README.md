@@ -25,6 +25,12 @@ GitHub Pages 将本仓库 `main` 分支根目录的 `catalog.json` 发布到固�
 4. **提交目录改动。** 从 `main` 开分支，更新根目录的 `catalog.json`。新插件向 `plugins` 数组添加一条记录，已有插件按原 ID 更新对应条目的版本、下载地址和校验值。新增或调整分类时，同时更新 `plugins/<类别>/<插件>/` 下的说明和 README 分类列表。通过 Pull Request 合并到 `main`。
 5. **验证已上线。** 等待 GitHub Pages 部署完成，确认在线 JSON 出现新条目，再在 SnipLite 的「发现插件」点击「刷新插件目录」，试一次安装或更新。
 
+### 屏幕录制发布验收
+
+提交前运行 `python scripts/check-recorder.py`，核对最新稳定版的下载地址、GitHub 附件摘要和包内清单。同步更新[屏幕录制说明](plugins/capture/screen-recorder/README.md)。目录合并且 Pages 部署后，运行 `python scripts/check-recorder.py --pages` 检查客户端使用的在线目录。
+
+GitHub Actions 会检查目录变更的 PR，并每六小时核对线上版本。检查失败时根据日志修正目录或排查 Pages 部署，再手动运行 **Verify Screen Recorder release** 复核。
+
 ## `catalog.json` 格式
 
 根节点的 `schemaVersion` 是目录文件的格式版本，目前为数字 `1`。`plugins` 是插件条目数组，每个 ID 保留一条记录，ID 比较忽略大小写。`plugin.json` 位于安装包内，声明该包的身份、版本和加载信息。
