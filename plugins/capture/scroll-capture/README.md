@@ -4,11 +4,14 @@
 
 | 版本 | SnipLite 版本 | 安装包 |
 | --- | --- | --- |
+| 0.1.21 | 0.3.16 及以上 | [下载 .snipplugin](https://github.com/GxDongV/SnipLite-Plugin-Catalog/releases/download/scroll-capture-v0.1.21/sniplite.scroll-capture-0.1.21.snipplugin) |
 | 0.1.20 | 0.3.16 及以上 | [下载 .snipplugin](https://github.com/GxDongV/SnipLite-Plugin-Catalog/releases/download/scroll-capture-v0.1.20/sniplite.scroll-capture-0.1.20.snipplugin) |
 | 0.1.15 | 0.3.16 及以上 | [下载 .snipplugin](https://github.com/GxDongV/SnipLite-Plugin-Catalog/releases/download/scroll-capture-v0.1.15/sniplite.scroll-capture-0.1.15.snipplugin) |
 | 0.1.13 | 0.3.16 及以上 | [下载 .snipplugin](https://github.com/GxDongV/SnipLite-Plugin-Catalog/releases/download/scroll-capture-v0.1.13/sniplite.scroll-capture-0.1.13.snipplugin) |
 | 0.1.8 | 0.3.16 及以上 | [下载 .snipplugin](https://github.com/GxDongV/SnipLite-Plugin-Catalog/releases/download/scroll-capture-v0.1.8/sniplite.scroll-capture-0.1.8.snipplugin) |
 | 0.1.7 | 0.3.16 及以上 | [下载 .snipplugin](https://github.com/GxDongV/SnipLite-Plugin-Catalog/releases/download/scroll-capture-v0.1.7/sniplite.scroll-capture-0.1.7.snipplugin) |
+
+0.1.21 支持点击缩略图回看长图，浅蓝色遮罩标出当前视野。拖动上下手柄调整保留范围，移出缩略图即可返回原页面继续滚动。
 
 0.1.20 会记住自动滚动开关。自动和手动长截图都会显示拼接进度，并避免截入控制面板的阴影。
 
@@ -21,4 +24,4 @@
 
 更新后重启 SnipLite。
 
-[版本发布页](https://github.com/GxDongV/SnipLite-Plugin-Catalog/releases/tag/scroll-capture-v0.1.20) · [插件源码](https://github.com/GxDongV/SnipLite-ScrollCapture)
+[版本发布页](https://github.com/GxDongV/SnipLite-Plugin-Catalog/releases/tag/scroll-capture-v0.1.21) · [插件源码](https://github.com/GxDongV/SnipLite-ScrollCapture)
