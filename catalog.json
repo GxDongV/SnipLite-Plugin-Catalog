@@ -8,12 +8,12 @@
       "author": "GxDongV",
       "description": "Capture and stitch a scrolling region automatically or manually.",
       "descriptionZhCn": "自动或手动滚动选区，并拼接成长截图。",
-      "version": "0.1.21",
+      "version": "0.1.23",
       "apiVersion": 1,
       "minHostVersion": "0.3.16",
       "architecture": "any",
-      "downloadUrl": "https://github.com/GxDongV/SnipLite-Plugin-Catalog/releases/download/scroll-capture-v0.1.21/sniplite.scroll-capture-0.1.21.snipplugin",
-      "sha256": "19b4ef01b1a6bb7d2c2a0c9ef7ec1d723449a220ddf9d0aa71b97ef03de6360c",
+      "downloadUrl": "https://github.com/GxDongV/SnipLite-ScrollCapture/releases/download/v0.1.23/sniplite.scroll-capture-0.1.23.snipplugin",
+      "sha256": "736fd5e9281bd6162660ad132a23a0872c623ba5ed0166575f2a0ffcb5af8ef5",
       "category": "capture"
     },
     {
@@ -23,12 +23,12 @@
       "author": "GxDongV",
       "description": "Record a selected region to MP4, GIF, APNG, or animated WebP with optional audio and input effects.",
       "descriptionZhCn": "录制屏幕选区，导出 MP4、GIF、APNG 或动态 WebP，可启用音频和键鼠特效。",
-      "version": "0.5.15",
+      "version": "0.6.6",
       "apiVersion": 1,
-      "minHostVersion": "0.3.36",
+      "minHostVersion": "0.4.0",
       "architecture": "x64",
-      "downloadUrl": "https://github.com/GxDongV/SnipLite-ScreenRecorder/releases/download/v0.5.15/sniplite.screen-recorder-0.5.15-win-x64.snipplugin",
-      "sha256": "8a04ec135a6c0db9e3b3ce3849f604c10002e83c5c763f70b92e35ec5da17877",
+      "downloadUrl": "https://github.com/GxDongV/SnipLite-ScreenRecorder/releases/download/v0.6.6/sniplite.screen-recorder-0.6.6-win-x64.snipplugin",
+      "sha256": "2a30fdd05a924ec44cf347e3fd00be7a1d3c131b6b3de43b9311e2c2e5424f37",
       "category": "capture"
     }
   ]
