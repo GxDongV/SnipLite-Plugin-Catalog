@@ -23,12 +23,12 @@
       "author": "GxDongV",
       "description": "Record a selected region to MP4, GIF, APNG, or animated WebP with optional audio and input effects.",
       "descriptionZhCn": "录制屏幕选区，导出 MP4、GIF、APNG 或动态 WebP，可启用音频和键鼠特效。",
-      "version": "0.6.6",
+      "version": "0.6.8",
       "apiVersion": 1,
       "minHostVersion": "0.4.0",
       "architecture": "x64",
-      "downloadUrl": "https://github.com/GxDongV/SnipLite-ScreenRecorder/releases/download/v0.6.6/sniplite.screen-recorder-0.6.6-win-x64.snipplugin",
-      "sha256": "2a30fdd05a924ec44cf347e3fd00be7a1d3c131b6b3de43b9311e2c2e5424f37",
+      "downloadUrl": "https://github.com/GxDongV/SnipLite-ScreenRecorder/releases/download/v0.6.8/sniplite.screen-recorder-0.6.8-win-x64.snipplugin",
+      "sha256": "c9e49054485cee316c87d29758d42b7393fb1d00b39cdee271a85b57f1a4ba16",
       "category": "capture"
     }
   ]
